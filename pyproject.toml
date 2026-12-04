@@ -1,0 +1,15 @@
+[project]
+name = "agent-evals"
+version = "0.1.0"
+description = "A small evaluation harness for LLM agents: golden datasets, checks, an LLM judge and tracing."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Raghav Sharma" }]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["agent_evals"]

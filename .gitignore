@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+examples/*.json
+examples/trace.jsonl
+.DS_Store
